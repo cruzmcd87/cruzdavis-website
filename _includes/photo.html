@@ -1,0 +1,9 @@
+{%- comment -%}Shows a photo only once the file has been uploaded to /images.{%- endcomment -%}
+{%- assign p = "/images/" | append: include.file -%}
+{%- assign found = site.static_files | where: "path", p | first -%}
+{%- if found -%}
+<figure class="photo{% if include.class %} {{ include.class }}{% endif %}">
+  <img src="{{ p | relative_url }}" alt="{{ include.alt | default: include.caption }}" loading="lazy">
+  {%- if include.caption %}<figcaption>{{ include.caption }}</figcaption>{% endif %}
+</figure>
+{%- endif -%}

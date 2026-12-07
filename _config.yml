@@ -1,0 +1,36 @@
+title: Cruz Davis
+description: Philosopher working in philosophy of science, epistemology, metaphysics, and metaphilosophy.
+permalink: pretty
+exclude: [README.md, HOW-TO-EDIT.md]
+
+# Top navigation. "section" ties sub-pages to their parent tab.
+nav:
+  - title: Home
+    url: /
+    section: home
+  - title: Research
+    url: /research/
+    section: research
+    children:
+      - { title: Overview, url: /research/ }
+      - { title: Publications, url: /research/publications/ }
+      - { title: Dissertation Summary, url: /research/dissertation-summary/ }
+      - { title: In Progress, url: /research/in-progress/ }
+      - { title: Future Research, url: /research/future-research/ }
+  - title: Teaching
+    url: /teaching/
+    section: teaching
+  - title: CV
+    url: /cv/
+    section: cv
+  - title: Fun Stuff
+    url: /fun-stuff/
+    section: fun
+  - title: Method, Theory & Reality
+    url: /method-theory-reality/
+    section: mtr
+    children:
+      - { title: About, url: /method-theory-reality/ }
+      - { title: Upcoming Events, url: /method-theory-reality/upcoming-events/ }
+      - { title: MTR 2026, url: /method-theory-reality/mtr-2026/ }
+      - { title: Past Events, url: /method-theory-reality/past-events/ }
