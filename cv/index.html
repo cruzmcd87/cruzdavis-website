@@ -6,7 +6,7 @@ kicker: Curriculum Vitae
 heading: CV
 wide: true
 ---
-<p><a class="button" href="{{ '/assets/cruz-davis-cv.pdf' | relative_url }}">Download CV (PDF)</a></p>
-<object class="cv-frame" data="{{ '/assets/cruz-davis-cv.pdf' | relative_url }}" type="application/pdf">
-  <p>Your browser can’t show the PDF here. <a href="{{ '/assets/cruz-davis-cv.pdf' | relative_url }}">Download the CV instead.</a></p>
+<p><a class="button" href="{{ '/assets/cruz-davis-cv.pdf' | relative_url }}?v={{ site.time | date: '%s' }}">Download CV (PDF)</a></p>
+<object class="cv-frame" data="{{ '/assets/cruz-davis-cv.pdf' | relative_url }}?v={{ site.time | date: '%s' }}" type="application/pdf">
+  <p>Your browser can’t show the PDF here. <a href="{{ '/assets/cruz-davis-cv.pdf' | relative_url }}?v={{ site.time | date: '%s' }}">Download the CV instead.</a></p>
 </object>

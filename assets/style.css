@@ -116,3 +116,13 @@ table.schedule tr.break td { color: var(--muted); font-style: italic; }
 /* Justified body text (even right edge). Hyphenation keeps word spacing tidy. */
 .content p, .content li { text-align: justify; -webkit-hyphens: auto; hyphens: auto; }
 .content figcaption, .content .subheading, .content .kicker, .content .label { text-align: left; }
+
+/* Home: text wraps around the photo, newspaper style */
+.home::after { content: ""; display: block; clear: both; }
+.home .headshot { float: left; width: 15rem; margin: .35rem 2rem 1rem 0; }
+@media (max-width: 719px) {
+  .home .headshot { width: 45%; margin: .3rem 1.1rem .6rem 0; }
+}
+.home .subheading { margin-bottom: 1.75rem; }
+.home .headshot { width: 13.5rem; }
+@media (max-width: 719px) { .home .headshot { width: 42%; } }
