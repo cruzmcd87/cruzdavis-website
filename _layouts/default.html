@@ -36,6 +36,10 @@
     {%- endif %}
   {%- endfor %}
 
+  {%- if page.banner %}
+  <div class="page-banner" style="background-image:url('{{ '/images/banner.jpg' | relative_url }}')" role="presentation"></div>
+  {%- endif %}
+
   <main class="wrap content{% if page.wide %} wide{% endif %}">
     {%- if page.heading %}
     <header class="page-header">

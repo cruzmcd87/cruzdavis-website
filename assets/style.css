@@ -108,3 +108,7 @@ table.schedule tr.break td { color: var(--muted); font-style: italic; }
   .menu-toggle:checked ~ .site-nav { display: flex; }
   table.schedule td:first-child { width: auto; white-space: normal; }
 }
+
+/* Banner strip (Publications and MTR pages) */
+.page-banner { height: 8rem; background-size: cover; background-position: center; }
+.photo.poster { max-width: 22rem; }
