@@ -126,3 +126,4 @@ table.schedule tr.break td { color: var(--muted); font-style: italic; }
 .home .subheading { margin-bottom: 1.75rem; }
 .home .headshot { width: 13.5rem; }
 @media (max-width: 719px) { .home .headshot { width: 42%; } }
+.mtr-intro .mtr-poster { max-width: 20rem; margin: 0 0 1rem; }
