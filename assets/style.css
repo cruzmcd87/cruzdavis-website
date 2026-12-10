@@ -112,3 +112,7 @@ table.schedule tr.break td { color: var(--muted); font-style: italic; }
 /* Banner strip (Publications and MTR pages) */
 .page-banner { height: 8rem; background-size: cover; background-position: center; }
 .photo.poster { max-width: 22rem; }
+
+/* Justified body text (even right edge). Hyphenation keeps word spacing tidy. */
+.content p, .content li { text-align: justify; -webkit-hyphens: auto; hyphens: auto; }
+.content figcaption, .content .subheading, .content .kicker, .content .label { text-align: left; }
