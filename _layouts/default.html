@@ -43,7 +43,7 @@
   <main class="wrap content{% if page.wide %} wide{% endif %}">
     {%- if page.heading %}
     <header class="page-header">
-      {%- if page.kicker %}<p class="kicker">{{ page.kicker }}</p>{% endif %}
+      {%- assign kd = page.kicker | downcase %}{%- assign hd = page.heading | downcase %}{%- if page.kicker and kd != hd %}<p class="kicker">{{ page.kicker }}</p>{% endif %}
       <h1>{{ page.heading }}</h1>
       {%- if page.subheading %}<p class="subheading">{{ page.subheading }}</p>{% endif %}
     </header>
